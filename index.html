@@ -1,0 +1,1074 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto Sala 4: Nanotecnología y Chips Cuánticos - CETis 50</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f4f4;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            background: linear-gradient(135deg, #8B3A4A 0%, #C17A89 100%);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        header p {
+            font-size: 1.2em;
+            opacity: 0.95;
+        }
+
+        .section {
+            background: white;
+            margin: 30px 0;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #8B3A4A;
+            border-bottom: 3px solid #8B3A4A;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+            font-size: 1.8em;
+        }
+
+        h3 {
+            color: #8B3A4A;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            font-size: 1.4em;
+        }
+
+        h4 {
+            color: #555;
+            margin-top: 15px;
+            margin-bottom: 8px;
+            font-size: 1.1em;
+        }
+
+        .objetivo {
+            background: #fff9e6;
+            border-left: 5px solid #8B3A4A;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 5px;
+        }
+
+        .advertencia {
+            background: #ffe6e6;
+            border-left: 5px solid #d32f2f;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 5px;
+        }
+
+        .advertencia h3 {
+            color: #d32f2f;
+            margin-top: 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+
+        table th {
+            background-color: #8B3A4A;
+            color: white;
+            padding: 12px;
+            text-align: left;
+        }
+
+        table td {
+            padding: 12px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        table tr:hover {
+            background-color: #f5f5f5;
+        }
+
+        .cronograma-item {
+            background: #f9f9f9;
+            border-left: 4px solid #8B3A4A;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 5px;
+        }
+
+        .cronograma-item h3 {
+            margin-top: 0;
+            color: #8B3A4A;
+        }
+
+        ul {
+            margin-left: 20px;
+            margin-top: 10px;
+        }
+
+        ul li {
+            margin: 8px 0;
+        }
+
+        ol {
+            margin-left: 20px;
+            margin-top: 10px;
+        }
+
+        ol li {
+            margin: 8px 0;
+        }
+
+        .roles-semana {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin: 20px 0;
+        }
+
+        .rol-card {
+            background: #f9f9f9;
+            border: 2px solid #8B3A4A;
+            border-radius: 8px;
+            padding: 15px;
+        }
+
+        .rol-card h4 {
+            color: #8B3A4A;
+            margin-top: 0;
+            font-size: 1.2em;
+        }
+
+        .materiales-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+
+        .material-item {
+            background: #f0f0f0;
+            padding: 10px 15px;
+            border-radius: 5px;
+            border-left: 3px solid #8B3A4A;
+        }
+
+        .entregables-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+
+        .entregable-card {
+            background: linear-gradient(135deg, #8B3A4A 0%, #C17A89 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .entregable-card h4 {
+            color: white;
+            margin: 0 0 10px 0;
+        }
+
+        footer {
+            background: #2c2c2c;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        .badge {
+            display: inline-block;
+            background: #8B3A4A;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 15px;
+            font-size: 0.9em;
+            margin-right: 5px;
+        }
+
+        .arquitectura {
+            background: #2c2c2c;
+            color: #00ff00;
+            font-family: 'Courier New', monospace;
+            padding: 20px;
+            border-radius: 5px;
+            overflow-x: auto;
+            margin: 20px 0;
+        }
+
+        .arquitectura pre {
+            margin: 0;
+            white-space: pre-wrap;
+        }
+
+        .dia-trabajo {
+            background: #f9f9f9;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            padding: 10px;
+            margin: 10px 0;
+        }
+
+        .dia-trabajo strong {
+            color: #8B3A4A;
+        }
+
+        @media print {
+            body {
+                background: white;
+            }
+            .section {
+                box-shadow: none;
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🔬 Proyecto Sala 4: Nanotecnología y Chips Cuánticos</h1>
+        <p>"Maqueta Interactiva con Makey Makey y Aplicación Flet" - Museo de la Informática – CETis 50</p>
+    </header>
+
+    <div class="container">
+        <!-- CONTEXTO -->
+        <div class="section">
+            <h2>📘 Contexto del Proyecto</h2>
+            <p>Este proyecto forma parte de la <strong>Sala 4: Nanotecnología y Chips Cuánticos</strong> del <strong>Museo de la Informática CETIS 50</strong>.</p>
+            <p>El propósito es crear una experiencia educativa interactiva que ayude a los visitantes a comprender la relación entre nanotecnología y microprocesadores, así como el impacto de los avances cuánticos en el procesamiento de información.</p>
+        </div>
+
+        <!-- OBJETIVO GENERAL -->
+        <div class="section">
+            <h2>🎯 Objetivo General</h2>
+            <div class="objetivo">
+                <p>Diseñar y desarrollar un <strong>módulo museográfico interactivo</strong> que combine:</p>
+                <ol>
+                    <li><strong>Una maqueta física de 4 capas</strong> que represente los niveles de zoom tecnológico (Macro, Micro, Nano, Cuántico).</li>
+                    <li><strong>Una aplicación Flet</strong> que muestre información visual y reproduzca audios educativos para cada nivel.</li>
+                    <li><strong>Integración con Makey Makey</strong> que permita a los visitantes interactuar táctilmente con la maqueta para controlar la aplicación.</li>
+                    <li><strong>Presentaciones de avance</strong> que documenten el proceso de desarrollo del proyecto.</li>
+                </ol>
+            </div>
+        </div>
+
+        <!-- COMPONENTES DEL PROYECTO -->
+        <div class="section">
+            <h2>🎯 Componentes del Proyecto</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Componente</th>
+                        <th>Porcentaje</th>
+                        <th>Descripción</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Maqueta física de 4 capas</strong></td>
+                        <td>40%</td>
+                        <td>Estructura elevada que representa los niveles Macro, Micro, Nano y Cuántico</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Integración Makey Makey</strong></td>
+                        <td>30%</td>
+                        <td>Conexiones táctiles que convierten toques en comandos de teclado</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Aplicación Flet</strong></td>
+                        <td>20%</td>
+                        <td>Software que muestra información y reproduce audios (ya desarrollado)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Presentación y documentación</strong></td>
+                        <td>10%</td>
+                        <td>Evidencias del proceso y presentaciones de avance</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- ARQUITECTURA DEL PROYECTO -->
+        <div class="section">
+            <h2>🛠️ Arquitectura del Proyecto</h2>
+            <div class="arquitectura">
+                <pre>
+┌─────────────────────────────────────────────────────────┐
+│                VISITANTE DEL MUSEO                      │
+└────────────────────┬────────────────────────────────────┘
+                     │
+                     │ Toca la maqueta física
+                     ↓
+┌─────────────────────────────────────────────────────────┐
+│              MAQUETA FÍSICA (4 capas)                   │
+│  ┌──────┐  ┌──────┐  ┌──────┐  ┌──────┐               │
+│  │Macro │  │Micro │  │ Nano │  │Cuánt.│               │
+│  │ 🔲  │  │ 🔬  │  │  ⚛️  │  │  🌀  │               │
+│  └──┬───┘  └──┬───┘  └──┬───┘  └──┬───┘               │
+│     │         │         │         │                     │
+│  [Papel aluminio en cada capa = botón táctil]          │
+└─────┼─────────┼─────────┼─────────┼─────────────────────┘
+      │         │         │         │
+      └─────────┴─────────┴─────────┘
+                     │
+              Cables cocodrilo
+                     ↓
+┌─────────────────────────────────────────────────────────┐
+│                  MAKEY MAKEY                            │
+│  Convierte toques en teclas:                            │
+│  • Toca capa 1 → ESPACIO (avanzar)                     │
+│  • Toca capa 2 → FLECHA ARRIBA (retroceder)            │
+│  • Toca capa 3 → CLICK (reset)                         │
+└────────────────────┬────────────────────────────────────┘
+                     │
+                  Cable USB
+                     ↓
+┌─────────────────────────────────────────────────────────┐
+│              COMPUTADORA + APLICACIÓN FLET              │
+│  • Recibe comandos del Makey Makey                      │
+│  • Cambia de nivel visual                               │
+│  • Reproduce audio correspondiente                      │
+│  • Muestra animaciones                                  │
+└────────────────────┬────────────────────────────────────┘
+                     │
+                Salida HDMI
+                     ↓
+┌─────────────────────────────────────────────────────────┐
+│                  PANTALLA/PROYECTOR                     │
+│  Muestra la interfaz visual para los visitantes         │
+└─────────────────────────────────────────────────────────┘
+                </pre>
+            </div>
+        </div>
+
+        <!-- DISEÑO DE LA MAQUETA -->
+        <div class="section">
+            <h2>🔨 Diseño de la Maqueta Física</h2>
+            
+            <h3>Concepto de la Maqueta</h3>
+            <p>Una estructura de <strong>4 capas elevadas</strong> que representan los niveles de zoom:</p>
+            
+            <div class="arquitectura">
+                <pre>
+Vista Lateral:
+                    ┌─────────┐
+                    │ Nivel 4 │ 🌀 Cuántico (9cm altura)
+                    │ QUBIT   │
+                ┌───┴─────────┴───┐
+                │    Nivel 3      │ ⚛️ Nano (6cm altura)
+                │    ÁTOMOS       │
+            ┌───┴─────────────────┴───┐
+            │      Nivel 2            │ 🔬 Micro (3cm altura)
+            │    MICROCHIP            │
+        ┌───┴─────────────────────────┴───┐
+        │         Nivel 1                 │ 🔲 Macro (base)
+        │    PLACA DE CIRCUITO            │
+        └─────────────────────────────────┘
+        ════════════════════════════════════
+                  BASE (40x60cm)
+                </pre>
+            </div>
+
+            <h3>Materiales Necesarios</h3>
+            <div class="materiales-list">
+                <div class="material-item">Base de madera/cartón grueso (40x60cm)</div>
+                <div class="material-item">Foam board para las 4 capas</div>
+                <div class="material-item">Pintura acrílica (colores del proyecto)</div>
+                <div class="material-item">Papel aluminio (zonas táctiles)</div>
+                <div class="material-item">Pegamento caliente</div>
+                <div class="material-item">Palitos/soportes para elevar capas</div>
+                <div class="material-item">Imágenes impresas de cada nivel</div>
+                <div class="material-item">Etiquetas y decoración</div>
+            </div>
+
+            <h3>Colores del Proyecto</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nivel</th>
+                        <th>Color</th>
+                        <th>Código Hex</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Nivel 1 - Macro</td>
+                        <td>Rojo oscuro</td>
+                        <td>#8B3A4A</td>
+                    </tr>
+                    <tr>
+                        <td>Nivel 2 - Micro</td>
+                        <td>Rojo medio</td>
+                        <td>#A64D5A</td>
+                    </tr>
+                    <tr>
+                        <td>Nivel 3 - Nano</td>
+                        <td>Rojo muy oscuro</td>
+                        <td>#6B2A3A</td>
+                    </tr>
+                    <tr>
+                        <td>Nivel 4 - Cuántico</td>
+                        <td>Rosa claro</td>
+                        <td>#C17A89</td>
+                    </tr>
+                    <tr>
+                        <td>Base</td>
+                        <td>Gris claro</td>
+                        <td>#E8E8E8</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- INTEGRACIÓN MAKEY MAKEY -->
+        <div class="section">
+            <h2>🔌 Integración Makey Makey</h2>
+            
+            <h3>Mapeo de Interacciones</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Maqueta Física</th>
+                        <th>Makey Makey</th>
+                        <th>Aplicación Flet</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Toca Capa 1 (Macro)</td>
+                        <td>[SPACE]</td>
+                        <td>Avanzar nivel</td>
+                    </tr>
+                    <tr>
+                        <td>Toca Capa 2 (Micro)</td>
+                        <td>[UP ARROW]</td>
+                        <td>Retroceder nivel</td>
+                    </tr>
+                    <tr>
+                        <td>Toca Capa 3 (Nano)</td>
+                        <td>[CLICK]</td>
+                        <td>Reset a nivel 1</td>
+                    </tr>
+                    <tr>
+                        <td>Zona común</td>
+                        <td>[EARTH]</td>
+                        <td>Usuario debe tocar</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>Proceso de Instalación</h3>
+            <ol>
+                <li>Cortar 3 cuadrados de papel aluminio (8x8cm)</li>
+                <li>Pegar en la parte frontal de cada capa</li>
+                <li>Conectar cables cocodrilo a cada zona de aluminio</li>
+                <li>Conectar el otro extremo a los pines del Makey Makey</li>
+                <li>Conectar cable EARTH a zona común (moneda/placa metálica)</li>
+                <li>Conectar Makey Makey a la PC por USB</li>
+                <li>Probar cada botón individualmente</li>
+            </ol>
+        </div>
+
+        <!-- EQUIPO DE TRABAJO -->
+        <div class="section">
+            <h2>👥 Asignación de Roles y Responsabilidades</h2>
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>Integrante</th>
+                        <th>Rol</th>
+                        <th>Horas Estimadas</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Guzmán Téllez Jimena Betsabet</strong></td>
+                        <td>🎨 Diseñadora Visual de la Maqueta</td>
+                        <td>16 horas</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Herrera Hernández Brayan Gabriel</strong></td>
+                        <td>🔨 Constructor de la Maqueta</td>
+                        <td>20 horas</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Bello Pérez Santiago</strong></td>
+                        <td>💻 Desarrollador de Software</td>
+                        <td>13 horas</td>
+                    </tr>
+                    <tr>
+                        <td><strong>De los Santos Venegas Oziel Omar</strong></td>
+                        <td>🔌 Especialista en Makey Makey</td>
+                        <td>12 horas</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Martín Sierra Giovani</strong></td>
+                        <td>✅ Tester y Coordinador de Contenido</td>
+                        <td>13 horas</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>Responsabilidades Detalladas</h3>
+
+            <div class="rol-card">
+                <h4>Jimena - Diseñadora Visual</h4>
+                <ul>
+                    <li>Buscar imágenes de circuitos, chips, átomos, qubits (2h)</li>
+                    <li>Diseñar layout de la maqueta con medidas (2h)</li>
+                    <li>Imprimir materiales (1h)</li>
+                    <li>Decorar maqueta (pegar imágenes, pintar bordes, etiquetas) (4h)</li>
+                    <li>Crear presentaciones para los 2 avances + final (3h)</li>
+                    <li>Documentar proceso fotográficamente (2h)</li>
+                    <li>Grabar y editar video demostrativo (2h)</li>
+                </ul>
+            </div>
+
+            <div class="rol-card">
+                <h4>Brayan - Constructor Principal</h4>
+                <ul>
+                    <li>Conseguir materiales (2h)</li>
+                    <li>Construir base de 40x60cm (2h)</li>
+                    <li>Crear soportes de 3cm, 6cm, 9cm (3h)</li>
+                    <li>Ensamblar las 4 capas con soportes (3h)</li>
+                    <li>Pintar estructura con colores del proyecto (3h)</li>
+                    <li>Instalar zonas táctiles de aluminio (2h)</li>
+                    <li>Acabados finales (pulir, limpiar, reforzar) (2h)</li>
+                    <li>Transportar maqueta al museo (1h)</li>
+                </ul>
+            </div>
+
+            <div class="rol-card">
+                <h4>Santiago - Desarrollador de Software</h4>
+                <ul>
+                    <li>Instalar Python + Flet en PC del museo (1h)</li>
+                    <li>Configurar código y rutas de audios (2h)</li>
+                    <li>Crear manual de instalación (2h)</li>
+                    <li>Ayudar con conexiones Makey Makey (2h)</li>
+                    <li>Debugging y solución de problemas (2h)</li>
+                    <li>Optimizar interfaz visual (2h)</li>
+                    <li>Instalación final en el museo (1h)</li>
+                    <li>Crear backup del código (1h)</li>
+                </ul>
+            </div>
+
+            <div class="rol-card">
+                <h4>Oziel - Especialista Makey Makey</h4>
+                <ul>
+                    <li>Investigar y ver tutoriales Makey Makey (2h)</li>
+                    <li>Crear diagrama de conexiones (1h)</li>
+                    <li>Preparar y etiquetar cables (1h)</li>
+                    <li>Conectar cables a zonas de aluminio (2h)</li>
+                    <li>Conectar cables a pines del Makey Makey (1h)</li>
+                    <li>Probar conectividad de cada zona (2h)</li>
+                    <li>Integración con aplicación Flet (2h)</li>
+                    <li>Ajustes finales y cables de repuesto (1h)</li>
+                </ul>
+            </div>
+
+            <div class="rol-card">
+                <h4>Giovani - Tester y Coordinador</h4>
+                <ul>
+                    <li>Verificar que los 4 audios funcionen (1h)</li>
+                    <li>Crear checklist de funcionamiento (1h)</li>
+                    <li>Probar maqueta física (2h)</li>
+                    <li>Probar aplicación nivel por nivel (2h)</li>
+                    <li>Probar sistema completo integrado (2h)</li>
+                    <li>Escribir manual de usuario para visitantes (2h)</li>
+                    <li>Preparar guión para presentación (1h)</li>
+                    <li>Coordinar equipo y seguimiento (2h)</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- CRONOGRAMA -->
+        <div class="section">
+            <h2>📅 Cronograma Detallado</h2>
+            
+            <div class="cronograma-item">
+                <h3>🔴 SEMANA 1: 8-13 Noviembre → REVISIÓN 1 (40% completado)</h3>
+                <p><span class="badge">Objetivo: Demostrar viabilidad del proyecto</span></p>
+                
+                <div class="dia-trabajo">
+                    <strong>Viernes 8 de noviembre</strong>
+                    <ul>
+                        <li><strong>Jimena:</strong> Buscar y seleccionar imágenes (2h)</li>
+                        <li><strong>Brayan:</strong> Conseguir todos los materiales (2h)</li>
+                        <li><strong>Santiago:</strong> Instalar Python + Flet + probar código (1h)</li>
+                        <li><strong>Oziel:</strong> Ver tutoriales Makey Makey (2h)</li>
+                        <li><strong>Giovani:</strong> Verificar que los 4 audios funcionen (1h)</li>
+                    </ul>
+                </div>
+
+                <div class="dia-trabajo">
+                    <strong>Sábado 9 de noviembre</strong>
+                    <ul>
+                        <li><strong>Jimena:</strong> Diseñar boceto de maqueta con medidas (2h)</li>
+                        <li><strong>Brayan:</strong> Cortar base 40x60cm + lijar (2h)</li>
+                        <li><strong>Santiago:</strong> Crear manual de instalación (2h)</li>
+                        <li><strong>Oziel:</strong> Crear diagrama de conexiones (1h)</li>
+                        <li><strong>Giovani:</strong> Crear checklist de pruebas (1h)</li>
+                    </ul>
+                </div>
+
+                <div class="dia-trabajo">
+                    <strong>Domingo 10 de noviembre</strong>
+                    <ul>
+                        <li><strong>Jimena:</strong> Imprimir imágenes a color (1h)</li>
+                        <li><strong>Brayan:</strong> Pintar base color #E8E8E8 (2h)</li>
+                        <li><strong>Santiago:</strong> Ayudar a Oziel con conexiones (2h)</li>
+                        <li><strong>Oziel:</strong> Crear prototipo de 1 botón táctil (2h)</li>
+                        <li><strong>Giovani:</strong> Probar código nivel por nivel (2h)</li>
+                    </ul>
+                </div>
+
+                <div class="dia-trabajo">
+                    <strong>Lunes 11 de noviembre</strong>
+                    <ul>
+                        <li><strong>Jimena:</strong> Crear etiquetas para niveles (1h)</li>
+                        <li><strong>Brayan:</strong> Construir soportes 3cm y 6cm (3h)</li>
+                        <li><strong>Santiago:</strong> Probar integración Makey Makey (1h)</li>
+                        <li><strong>Oziel:</strong> Conectar 1 botón al Makey Makey (2h)</li>
+                        <li><strong>Giovani:</strong> Escribir guión presentación (1h)</li>
+                    </ul>
+                </div>
+
+                <div class="dia-trabajo">
+                    <strong>Martes 12 de noviembre</strong>
+                    <ul>
+                        <li><strong>Jimena:</strong> Preparar presentación PPT (3h)</li>
+                        <li><strong>Brayan:</strong> Ensamblar capa 1 y 2 (3h)</li>
+                        <li><strong>Santiago:</strong> Verificar funcionamiento completo (1h)</li>
+                        <li><strong>Oziel:</strong> Probar botón con código (1h)</li>
+                        <li><strong>Giovani:</strong> Hacer checklist final (1h)</li>
+                    </ul>
+                </div>
+
+                <div class="dia-trabajo">
+                    <strong>Miércoles 13 de noviembre</strong>
+                    <p>🎤 <strong>ENSAYO PRESENTACIÓN (todos 1h) + REVISIÓN 1</strong></p>
+                </div>
+
+                <h4>Entregables Revisión 1:</h4>
+                <div class="entregables-grid">
+                    <div class="entregable-card">
+                        <h4>Jimena</h4>
+                        <p>Boceto + imágenes impresas + presentación</p>
+                    </div>
+                    <div class="entregable-card">
+                        <h4>Brayan</h4>
+                        <p>Base pintada + 2 capas ensambladas</p>
+                    </div>
+                    <div class="entregable-card">
+                        <h4>Santiago</h4>
+                        <p>Código funcionando + manual</p>
+                    </div>
+                    <div class="entregable-card">
+                        <h4>Oziel</h4>
+                        <p>Diagrama + 1 botón funcionando</p>
+                    </div>
+                    <div class="entregable-card">
+                        <h4>Giovani</h4>
+                        <p>Audios verificados + checklist</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cronograma-item">
+                <h3>🟡 SEMANA 2: 14-20 Noviembre → REVISIÓN 2 (90% completado)</h3>
+                <p><span class="badge">Objetivo: Proyecto casi terminado, solo faltan detalles</span></p>
+                
+                <div class="dia-trabajo">
+                    <strong>Viernes 14 de noviembre</strong>
+                    <ul>
+                        <li><strong>Jimena:</strong> Pegar imágenes en capas 1 y 2 (2h)</li>
+                        <li><strong>Brayan:</strong> Construir soporte 9cm (2h)</li>
+                        <li><strong>Santiago:</strong> Debugging si hay errores (2h)</li>
+                        <li><strong>Oziel:</strong> Instalar botón ABAJO en maqueta (2h)</li>
+                        <li><strong>Giovani:</strong> Tomar fotos del proceso (1h)</li>
+                    </ul>
+                </div>
+
+                <div class="dia-trabajo">
+                    <strong>Sábado 15 de noviembre</strong>
+                    <ul>
+                        <li><strong>Jimena:</strong> Pintar bordes con colores (2h)</li>
+                        <li><strong>Brayan:</strong> Ensamblar capa 3 y 4 (3h)</li>
+                        <li><strong>Santiago:</strong> Probar integración completa (1h)</li>
+                        <li><strong>Oziel:</strong> Instalar botón ARRIBA en maqueta (2h)</li>
+                        <li><strong>Giovani:</strong> Actualizar manual de usuario (2h)</li>
+                    </ul>
+                </div>
+
+                <div class="dia-trabajo">
+                    <strong>Domingo 16 de noviembre</strong>
+                    <ul>
+                        <li><strong>Jimena:</strong> Pegar etiquetas 🔲🔬⚛️🌀 (1h)</li>
+                        <li><strong>Brayan:</strong> Pintar detalles y acabados (2h)</li>
+                        <li><strong>Santiago:</strong> Crear backup del código (1h)</li>
+                        <li><strong>Oziel:</strong> Instalar botón RESET en maqueta (2h)</li>
+                        <li><strong>Giovani:</strong> Hacer video corto 30 seg (1h)</li>
+                    </ul>
+                </div>
+
+                <div class="dia-trabajo">
+                    <strong>Lunes 17 de noviembre</strong>
+                    <ul>
+                        <li><strong>Jimena:</strong> Decoración final (brillos, detalles) (2h)</li>
+                        <li><strong>Brayan:</strong> Pegar iconos y letreros (2h)</li>
+                        <li><strong>Santiago:</strong> Optimizar velocidad (1h)</li>
+                        <li><strong>Oziel:</strong> Probar los 3 botones juntos (2h)</li>
+                        <li><strong>Giovani:</strong> Reporte de pruebas completo (2h)</li>
+                    </ul>
+                </div>
+
+                <div class="dia-trabajo">
+                    <strong>Martes 18 de noviembre</strong>
+                    <ul>
+                        <li><strong>Jimena:</strong> Tomar fotos profesionales (1h)</li>
+                        <li><strong>Brayan:</strong> Limpieza y pulido final (1h)</li>
+                        <li><strong>Santiago:</strong> Verificar todo funcione (1h)</li>
+                        <li><strong>Oziel:</strong> Ajustar cables flojos (1h)</li>
+                        <li><strong>Giovani:</strong> Preparar presentación Avance 2 (1h)</li>
+                    </ul>
+                </div>
+
+                <div class="dia-trabajo">
+                    <strong>Miércoles 19 de noviembre</strong>
+                    <ul>
+                        <li><strong>Jimena:</strong> Actualizar presentación (2h)</li>
+                        <li><strong>Brayan:</strong> Verificar estructura (1h)</li>
+                        <li><strong>Santiago:</strong> Última revisión (1h)</li>
+                        <li><strong>Oziel:</strong> Verificar conexiones (1h)</li>
+                        <li><strong>Giovani:</strong> Coordinar ensayo (1h)</li>
+                    </ul>
+                </div>
+
+                <div class="dia-trabajo">
+                    <strong>Jueves 20 de noviembre</strong>
+                    <p>🎤 <strong>ENSAYO PRESENTACIÓN (todos 1h) + REVISIÓN 2</strong></p>
+                </div>
+
+                <h4>Entregables Revisión 2:</h4>
+                <div class="entregables-grid">
+                    <div class="entregable-card">
+                        <h4>Jimena</h4>
+                        <p>Maqueta decorada + fotos + presentación</p>
+                    </div>
+                    <div class="entregable-card">
+                        <h4>Brayan</h4>
+                        <p>Estructura completa (4 capas)</p>
+                    </div>
+                    <div class="entregable-card">
+                        <h4>Santiago</h4>
+                        <p>Sistema funcionando + backup</p>
+                    </div>
+                    <div class="entregable-card">
+                        <h4>Oziel</h4>
+                        <p>3 botones Makey Makey funcionando</p>
+                    </div>
+                    <div class="entregable-card">
+                        <h4>Giovani</h4>
+                        <p>Manual + video + reporte</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cronograma-item">
+                <h3>🟢 SEMANA 3: 21-27 Noviembre → PRESENTACIÓN FINAL (100%)</h3>
+                <p><span class="badge">Objetivo: Proyecto 100% funcional y presentación impecable</span></p>
+                
+                <div class="dia-trabajo">
+                    <strong>Viernes 21 de noviembre</strong>
+                    <ul>
+                        <li><strong>Todos:</strong> Retoques finales en sus áreas (1h cada uno)</li>
+                    </ul>
+                </div>
+
+                <div class="dia-trabajo">
+                    <strong>Sábado 22 de noviembre</strong>
+                    <ul>
+                        <li><strong>Jimena:</strong> Grabar video demo 2 min (2h)</li>
+                        <li><strong>Brayan:</strong> Preparar transporte (1h)</li>
+                        <li><strong>Santiago:</strong> Llevar laptop respaldo (1h)</li>
+                        <li><strong>Oziel:</strong> Empacar Makey Makey (1h)</li>
+                        <li><strong>Giovani:</strong> Coordinar logística (1h)</li>
+                    </ul>
+                </div>
+
+                <div class="dia-trabajo">
+                    <strong>Domingo 23 de noviembre</strong>
+                    <ul>
+                        <li><strong>Jimena:</strong> Editar video final (2h)</li>
+                        <li><strong>Brayan:</strong> Proteger maqueta (1h)</li>
+                        <li><strong>Santiago:</strong> Instalar en PC museo (1h)</li>
+                        <li><strong>Oziel:</strong> Probar en lugar real (1h)</li>
+                        <li><strong>Giovani:</strong> Ensayo general (1h)</li>
+                    </ul>
+                </div>
+
+                <div class="dia-trabajo">
+                    <strong>Lunes 24 de noviembre</strong>
+                    <ul>
+                        <li><strong>Todos:</strong> Instalación y configuración en el museo (1h cada uno)</li>
+                    </ul>
+                </div>
+
+                <div class="dia-trabajo">
+                    <strong>Martes 25 de noviembre</strong>
+                    <ul>
+                        <li><strong>Todos:</strong> Pruebas finales y ajustes (1h cada uno)</li>
+                    </ul>
+                </div>
+
+                <div class="dia-trabajo">
+                    <strong>Miércoles 26 de noviembre</strong>
+                    <p>🎤 <strong>ENSAYO GENERAL COMPLETO EN EL MUSEO (todos 2h)</strong></p>
+                </div>
+
+                <div class="dia-trabajo">
+                    <strong>Jueves 27 de noviembre</strong>
+                    <p>🎉 <strong>PRESENTACIÓN FINAL</strong></p>
+                </div>
+
+                <h4>Entregables Finales:</h4>
+                <div class="entregables-grid">
+                    <div class="entregable-card">
+                        <h4>Jimena</h4>
+                        <p>Presentación profesional + video demo 2 min</p>
+                    </div>
+                    <div class="entregable-card">
+                        <h4>Brayan</h4>
+                        <p>Maqueta 100% terminada y transportada</p>
+                    </div>
+                    <div class="entregable-card">
+                        <h4>Santiago</h4>
+                        <p>Código final funcionando + manual instalación PDF</p>
+                    </div>
+                    <div class="entregable-card">
+                        <h4>Oziel</h4>
+                        <p>Sistema Makey Makey 100% integrado y probado</p>
+                    </div>
+                    <div class="entregable-card">
+                        <h4>Giovani</h4>
+                        <p>Manual de usuario + reporte final del proyecto</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- SISTEMA DE SEGUIMIENTO -->
+        <div class="section">
+            <h2>🎯 Sistema de Seguimiento Diario</h2>
+            
+            <h3>Grupo de WhatsApp - Reglas:</h3>
+            <ol>
+                <li><strong>📸 Foto diaria obligatoria</strong> (antes de las 9 PM)</li>
+                <li><strong>✅ Confirmar tarea completada</strong> con mensaje</li>
+                <li><strong>🆘 Avisar si hay problema</strong> inmediatamente</li>
+                <li><strong>⏰ Reunión diaria 15 min</strong> (8 PM por videollamada)</li>
+            </ol>
+
+            <h3>Formato Reporte Diario:</h3>
+            <div class="objetivo">
+                <pre>
+[Nombre] - [Fecha]
+✅ Hoy completé: [tarea]
+📸 Evidencia: [foto adjunta]
+🔜 Mañana haré: [siguiente tarea]
+❓ Problemas: [ninguno / descripción]
+                </pre>
+            </div>
+        </div>
+
+        <!-- PLAN DE CONTINGENCIA -->
+        <div class="section">
+            <h2>🚨 Plan de Contingencia</h2>
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>Problema</th>
+                        <th>Solución</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Santiago no avanza código</td>
+                        <td>Jimena + Giovani hacen ajustes menores / Buscar ayuda externa</td>
+                    </tr>
+                    <tr>
+                        <td>Brayan no termina maqueta</td>
+                        <td>Jimena ayuda con decoración / Oziel con ensamblaje</td>
+                    </tr>
+                    <tr>
+                        <td>Oziel no conecta Makey Makey</td>
+                        <td>Santiago hace las conexiones / Tutorial YouTube</td>
+                    </tr>
+                    <tr>
+                        <td>Giovani no entrega contenido</td>
+                        <td>Jimena escribe los textos / Santiago verifica audios</td>
+                    </tr>
+                    <tr>
+                        <td>Jimena no hace presentación</td>
+                        <td>Giovani toma el rol / Usar plantilla simple</td>
+                    </tr>
+                    <tr>
+                        <td>Maqueta se rompe en transporte</td>
+                        <td>Llevar pegamento y cinta / Reparar en sitio</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- CRITERIOS DE ÉXITO -->
+        <div class="section">
+            <h2>✅ Checklist de Éxito Final</h2>
+            
+            <h3>Maqueta Física:</h3>
+            <ul>
+                <li>✅ 4 capas visibles y diferenciadas</li>
+                <li>✅ Estructura estable y resistente</li>
+                <li>✅ Decoración profesional con colores del proyecto</li>
+                <li>✅ Etiquetas e iconos claros</li>
+                <li>✅ 3-4 zonas táctiles de aluminio funcionando</li>
+            </ul>
+
+            <h3>Aplicación Flet:</h3>
+            <ul>
+                <li>✅ Código ejecuta sin errores</li>
+                <li>✅ Cambia de nivel correctamente</li>
+                <li>✅ 4 audios se reproducen</li>
+                <li>✅ Animaciones funcionan suavemente</li>
+                <li>✅ Interfaz se ve bien en pantalla completa</li>
+            </ul>
+
+            <h3>Integración Makey Makey:</h3>
+            <ul>
+                <li>✅ Conexiones firmes y seguras</li>
+                <li>✅ Respuesta inmediata al tocar maqueta</li>
+                <li>✅ Cada zona táctil controla la aplicación correctamente</li>
+                <li>✅ Usuario puede interactuar fácilmente</li>
+            </ul>
+
+            <h3>Presentación:</h3>
+            <ul>
+                <li>✅ Demostración en vivo funciona perfectamente</li>
+                <li>✅ Todos los integrantes participan</li>
+                <li>✅ Hay evidencia del trabajo de cada uno</li>
+                <li>✅ Video demostrativo profesional</li>
+            </ul>
+        </div>
+
+        <!-- DISTRIBUCIÓN DE CARGA -->
+        <div class="section">
+            <h2>📊 Distribución de Carga de Trabajo</h2>
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>Integrante</th>
+                        <th>% Trabajo</th>
+                        <th>Horas Estimadas</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Jimena</strong></td>
+                        <td>21%</td>
+                        <td>~16 horas</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Brayan</strong></td>
+                        <td>27%</td>
+                        <td>~20 horas</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Santiago</strong></td>
+                        <td>17%</td>
+                        <td>~13 horas</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Oziel</strong></td>
+                        <td>16%</td>
+                        <td>~12 horas</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Giovani</strong></td>
+                        <td>17%</td>
+                        <td>~13 horas</td>
+                    </tr>
+                    <tr>
+                        <td><strong>TOTAL</strong></td>
+                        <td><strong>100%</strong></td>
+                        <td><strong>~74 horas equipo</strong></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- NOTAS FINALES -->
+        <div class="section">
+            <h2>💼 Notas Finales</h2>
+            <div class="advertencia">
+                <h3>⚠️ Regla del Equipo</h3>
+                <p><strong>En este equipo no existen tiempos muertos.</strong></p>
+                <p>Todos trabajan simultáneamente en su área. Si un alumno termina antes, apoya al resto (documenta, edita, ensambla o prueba).</p>
+            </div>
+
+            <div class="objetivo">
+                <h3>🎯 Objetivo Formativo</h3>
+                <p>El objetivo no es solo construir un proyecto funcional, sino formar un <strong>equipo capaz de coordinar creatividad, técnica y disciplina</strong>, reflejando los valores y profesionalismo del <strong>CETIS 50</strong>.</p>
+                <p>Este proyecto busca desarrollar:</p>
+                <ul>
+                    <li><strong>Trabajo en equipo</strong> y colaboración efectiva</li>
+                    <li><strong>Responsabilidad individual</strong> con impacto colectivo</li>
+                    <li><strong>Habilidades técnicas</strong> en programación, diseño y electrónica</li>
+                    <li><strong>Comunicación efectiva</strong> y documentación profesional</li>
+                    <li><strong>Resolución de problemas</strong> y adaptabilidad</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>🔬 <strong>Museo de la Informática - CETis 50</strong></p>
+        <p>Proyecto Sala 4: "Nanotecnología y Chips Cuánticos" | 2025</p>
+    </footer>
+</body>
+</html>
